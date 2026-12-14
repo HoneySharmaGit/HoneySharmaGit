@@ -12,7 +12,7 @@
 ### 🧑‍💻 About Me
 
 - ☕ Java Backend Developer with **3+ years** of experience building scalable, high-performance services in **fintech** (mutual funds & payments)
-- 🏦 Currently at **Indiabulls Securities** (formerly Dhani Stocks), working on the Mutual Fund platform
+- 🏦 Currently at **Jainam Broking** working on the Stock platform
 - ⚡ Built a **Redis** caching layer and an **Elasticsearch** fund search engine, both serving results in **under 100 ms**
 - 🛒 Architected the **Mutual Fund Cart**, letting investors place multiple SIP and lumpsum orders in a single transaction
 - 📈 Improved application performance by **30–35%** through third-party API integrations, multithreading and SQL tuning
@@ -25,7 +25,8 @@
 
 | Company | Role | Period |
 |---|---|---|
-| **Indiabulls Securities** (formerly Dhani Stocks Ltd.) | Java Developer | Feb 2024 – Present |
+| **Jainam Broking Ltd** | Senior Executive | July 2026 – Present |
+| **Indiabulls Securities** (formerly Dhani Stocks Ltd.) | Java Developer | Feb 2024 – July 2026 |
 | **UniqPay Payment Service** | Java Developer | Mar 2023 – Feb 2024 |
 
 ---
